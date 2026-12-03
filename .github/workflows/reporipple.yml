@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate RepoRipple reports
         id: reporipple
-        uses: adiarora06/RepoRipple@a31b01bb4eb56675c80d5665f5ffd449ce802488 # Python 3.14 support
+        uses: adiarora06/RepoRipple@2f62f646d9969dce1cbfc7cb6c424d5a4c503e86 # v0.6.1
         with:
           base: ${{ github.event.pull_request.base.sha || format('origin/{0}', github.event.repository.default_branch) }}
           reports-directory: reporipple-reports
