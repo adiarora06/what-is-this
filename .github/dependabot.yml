@@ -5,15 +5,28 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      production-dependencies:
+        dependency-type: production
+      development-dependencies:
+        dependency-type: development
 
   - package-ecosystem: pip
     directory: /model-service
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      model-service-dependencies:
+        patterns:
+          - "*"
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      workflow-dependencies:
+        patterns:
+          - "*"
